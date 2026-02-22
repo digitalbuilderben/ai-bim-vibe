@@ -2,7 +2,7 @@
 
 An open-source experiment in building a full-featured IFC/BIM viewer entirely through AI-assisted development. Each iteration was built in a single conversation with [Claude Cowork](https://claude.ai), progressively adding real construction technology capabilities — from 3D model loading to quantity takeoffs, cost estimation, and production tracking.
 
-**[Live Site →](https://turnerdigitalbuilder.github.io/Claude-Cowork-AI-BIMing/)**
+**[Live Site →](https://digitalbuilderben.github.io/ai-bim-vibe/)**
 
 ---
 
@@ -10,8 +10,8 @@ An open-source experiment in building a full-featured IFC/BIM viewer entirely th
 
 | | |
 |---|---|
-| **[Launch Demo](https://turnerdigitalbuilder.github.io/Claude-Cowork-AI-BIMing/demo/index.html)** | Pre-loads the structural model so you can explore every feature immediately — no upload required. |
-| **[Launch Latest Viewer](https://turnerdigitalbuilder.github.io/Claude-Cowork-AI-BIMing/lastest-viewer/index.html)** | Upload your own IFC models to view, analyze, and track — starts with a blank canvas. |
+| **[Launch Demo](https://digitalbuilderben.github.io/ai-bim-vibe/demo/index.html)** | Pre-loads the structural model so you can explore every feature immediately — no upload required. |
+| **[Launch Latest Viewer](https://digitalbuilderben.github.io/ai-bim-vibe/lastest-viewer/index.html)** | Upload your own IFC models to view, analyze, and track — starts with a blank canvas. |
 
 Sample IFC models from the Snowdon Towers project are available in the [`models/`](models/) folder if you want to try the latest viewer with real data.
 
@@ -52,7 +52,7 @@ Each version was built in a single AI-assisted conversation, with no traditional
 | 07 | Cost Estimation | Editable unit costs, extended totals, project cost summary, JSON/CSV persistence |
 | 08 | Production Tracking | Installation status, date tracking, timeline playback, S-curve dashboard |
 
-Archived versions are browsable from the [landing page](https://turnerdigitalbuilder.github.io/Claude-Cowork-AI-BIMing/) under "Build Progress."
+Archived versions are browsable from the [landing page](https://digitalbuilderben.github.io/ai-bim-vibe/) under "Build Progress."
 
 ---
 
@@ -147,8 +147,8 @@ To use them with the latest viewer: download the files, then drag and drop them 
 No install required. Clone the repo and serve the files with any static server:
 
 ```bash
-git clone https://github.com/TurnerDigitalBuilder/Claude-Cowork-AI-BIMing.git
-cd Claude-Cowork-AI-BIMing
+git clone https://github.com/digitalbuilderben/ai-bim-vibe.git
+cd ai-bim-vibe
 
 # Any of these work:
 python3 -m http.server 8000
@@ -162,6 +162,6 @@ Or just open `index.html` directly in a browser — the CDN-loaded dependencies 
 
 ## About
 
-This project was built by [Turner Digital Builder](https://github.com/TurnerDigitalBuilder) as an experiment in AI-assisted construction technology development. Every line of code was written through conversational direction with Claude, Anthropic's AI assistant, using the Cowork desktop environment. No traditional IDE was used.
+This project was built by [digitalbuilderben](https://github.com/digitalbuilderben) as an experiment in AI-assisted construction technology development. Every line of code was written through conversational direction with Claude, Anthropic's AI assistant, using the Cowork desktop environment. No traditional IDE was used.
 
 The goal was to explore how far AI-assisted development can go in a specialized domain like construction — where you need deep knowledge of IFC data structures, BIM workflows, 3D graphics, and construction operations to build useful tools.
